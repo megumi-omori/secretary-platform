@@ -36,6 +36,21 @@ yarn-error.log*
 # vercel
 .vercel
 
+# project docs (tickets, progress, review notes)
+*.md
+!CLAUDE.md
+!README.md
+
+# image files
+*.png
+*.jpg
+*.jpeg
+
+# task tracking
+task.md
+tickets/
+docs/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
